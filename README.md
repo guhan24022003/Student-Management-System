@@ -87,6 +87,6 @@ MIT License
 ## 📬 Contact
 
 **Developer:** Guhan Dakshinamoorthy
-**Email:** [dakshinamoorthysocial@gmail.com]
+**Email:** [ guhanvikas@gmail.com]
 
 If you have any questions or want new features, feel free to contact me!
